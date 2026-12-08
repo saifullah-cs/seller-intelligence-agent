@@ -1,3 +1,4 @@
+
 {
   "name": "seller-intelligence-agent",
   "version": "0.1.0",
@@ -7,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "postinstall": "prisma skills sync || exit 0"
+    "postinstall": "prisma generate"
   },
   "dependencies": {
     "@prisma/adapter-mariadb": "^7.10.0",
